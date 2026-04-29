@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Generated/test xlsx files — users produce their own.
+# Includes input_template.xlsx, sample_input.xlsx, valuation_model.xlsx,
+# demo.xlsx, and any test fixtures (apex_*, etc.).
+*.xlsx
+
+# LibreOffice recalc artifacts (verify.py)
+_recalc/
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
